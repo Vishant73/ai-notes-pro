@@ -1,11 +1,11 @@
 {
   "name": "ai-notes-pro",
   "version": "2.0.0",
-  "description": "AI Notes Summarizer & Quiz Generator — Major Project",
+  "description": "AI Notes Summarizer & Quiz Generator \u2014 Major Project",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js"
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js"
   },
   "author": "Vishant Chouhan",
   "license": "ISC",
